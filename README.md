@@ -3,7 +3,7 @@
 
 A lightweight **Moondream2-based vision-language model** designed to explain internet memes by breaking down their **visual cues, cultural context, references, and punchlines** in plain English.
 
----
+
 
 ## ✨ Overview
 
@@ -16,7 +16,7 @@ This project is ideal for:
 - Internet culture analysis
 - Accessibility and content understanding
 
----
+
 
 ## 🚀 Features
 
@@ -28,13 +28,13 @@ This project is ideal for:
 - Hugging Face compatible
 - Code-only, reproducible setup
 
----
+
 
 ## 🧠 Base Model
 
 - **Moondream2** (Vision-Language Model)
 
----
+
 
 ## 📁 Project Structure
 
@@ -56,7 +56,7 @@ meme-sight-mini/
 └── README.md
 ```
 
----
+
 
 ## 🛠️ Requirements
 
@@ -69,7 +69,7 @@ meme-sight-mini/
 pip install -r requirements.txt
 ```
 
----
+
 
 ## 📚 Dataset
 
@@ -90,7 +90,7 @@ Format:
 
 Images are referenced by filename and should be stored separately during training.
 
----
+
 
 ## 🏋️ Training (Adapter Fine-Tuning)
 
@@ -98,7 +98,7 @@ Images are referenced by filename and should be stored separately during trainin
 python training/finetune_adapter.py
 ```
 
----
+
 
 ## 🧪 Inference
 
@@ -106,7 +106,7 @@ python training/finetune_adapter.py
 python inference/explain_meme.py
 ```
 
----
+
 
 ## 🧪 Evaluation
 
@@ -114,31 +114,4 @@ python inference/explain_meme.py
 python eval/eval_explanations.py
 ```
 
----
 
-## ⚠️ Important Notes
-
-- This repository contains **code only**
-- Model weights are **not included**
-- Upload trained weights to **Hugging Face**, not GitHub
-- Use **Git LFS** for large files if needed
-
----
-
-## 🎯 Use Cases
-
-- Meme explanation apps
-- Internet culture research
-- Accessibility tools
-- Educational content
-- Vision-language experimentation
-
----
-
-## 📜 License
-
-Apache License 2.0
-
----
-
-**Helping memes make sense — one image at a time.**
